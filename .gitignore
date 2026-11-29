@@ -1,0 +1,25 @@
+# Python & Virtual Environments
+.venv/
+venv/
+**/.venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Frontend Dependencies & Builds
+med-frontend/node_modules/
+**/node_modules/
+med-frontend/dist/
+**/dist/
+
+# Local Vector DB Runtime Locks & Generated Samples
+med-backend/qdrant_clinical_db/
+med-backend/sample_lab_report.png
+med-backend/sample_annotated_lab.png
+
+# OS & Env
+.DS_Store
+Thumbs.db
+.env
